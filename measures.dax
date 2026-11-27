@@ -1,0 +1,56 @@
+// Power BI model measures. Each measure is already included in the project.
+
+// Sales. Net sales after discount. The source stores money in cents.
+Total Sales =
+DIVIDE(SUM('Sales'[Net Sales Cents]), 100)
+
+// Sales. Counts distinct validated sales transactions.
+Transaction Count =
+DISTINCTCOUNT('Sales'[Transaction ID])
+
+// Sales. Divides net sales by the distinct number of transactions in context.
+Average Sale per Transaction =
+DIVIDE([Total Sales], [Transaction Count])
+
+// Sales. Counts transactions whose post-discount value strictly exceeds USD 1,000.
+High-Value Transactions =
+COALESCE(
+    CALCULATE([Transaction Count], KEEPFILTERS('Sales'[Net Sales Cents] > 100000)),
+    0
+)
+
+// Sales. Calendar-year net sales through the latest sale date in the current context.
+Sales YTD =
+VAR LastSaleDate = MAX('Sales'[Sale Date])
+RETURN
+    IF(
+        NOT ISBLANK(LastSaleDate),
+        VAR YearStart = DATE(YEAR(LastSaleDate), 1, 1)
+        RETURN
+            CALCULATE(
+                [Total Sales],
+                FILTER(ALL('Calendar'), 'Calendar'[Date] >= YearStart && 'Calendar'[Date] <= LastSaleDate)
+            )
+    )
+
+// Sales. Returns revenue only for the five highest-revenue products. Product ID breaks ties.
+Top 5 Product Revenue =
+VAR ProductId = SELECTEDVALUE('Products'[Product ID])
+VAR Candidates = ADDCOLUMNS(ALLSELECTED('Products'), "@Revenue", [Total Sales])
+VAR TopProducts =
+    TOPN(5, FILTER(Candidates, NOT ISBLANK([@Revenue])),
+        [@Revenue], DESC, 'Products'[Product ID], ASC)
+RETURN
+    IF(
+        NOT ISINSCOPE('Products'[Product Name])
+            || CONTAINS(TopProducts, 'Products'[Product ID], ProductId),
+        SUMX(FILTER(TopProducts, ISBLANK(ProductId) || 'Products'[Product ID] = ProductId), [@Revenue])
+    )
+
+// Customers. Counts unique customers that passed the Task 3 validation rules.
+Total Customers =
+COALESCE(DISTINCTCOUNT('Customers'[Customer Key]), 0)
+
+// Customers. Adds loyalty point balances for the filtered customer records.
+Total Loyalty Points =
+SUM('Customers'[Loyalty Points])

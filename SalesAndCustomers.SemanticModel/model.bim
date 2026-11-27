@@ -1,0 +1,535 @@
+{
+  "compatibilityLevel": 1561,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": false
+    },
+    "tables": [
+      {
+        "name": "Sales",
+        "lineageTag": "0f5aff81-e5ef-5c99-b2d3-322a72fd9932",
+        "columns": [
+          {
+            "name": "Transaction ID",
+            "dataType": "string",
+            "sourceColumn": "Transaction ID",
+            "summarizeBy": "none",
+            "lineageTag": "2e8ab64e-e44f-56cf-a5b5-fc14051ac5b1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true
+          },
+          {
+            "name": "Sale Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Sale Date",
+            "summarizeBy": "none",
+            "lineageTag": "48959b8f-c050-5fef-ae3d-e38c71d7ac88",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "isHidden": true,
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none",
+            "lineageTag": "7dec54f0-8c3e-5c25-acc1-c10b16b0d719",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true
+          },
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none",
+            "lineageTag": "3b756f38-412b-56ae-906f-241d56544f3f",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true
+          },
+          {
+            "name": "Net Sales Cents",
+            "dataType": "int64",
+            "sourceColumn": "Net Sales Cents",
+            "summarizeBy": "none",
+            "lineageTag": "e26ba18f-75e3-5ec5-a7e1-3b8e18141cb4",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sales",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Json.Document(Binary.Decompress(Binary.FromText(\"fZ3NbiY7b4Tv5VvnACJFUtIFZBsESIAsgiyyCJBdgPzcf2yP3+4ipdLqYDB17Hf6UaGsMtX613/92z+3Jn/7u79p0/5Xk7/Ev/7wD//13//7n1///cfvv5K51pr/9nc/Un2k+pe0rz/803/936/066++hP4rtEdof+m38F/+43/+90f39TfqZutX6I/Q/xJN3/zrrzxGa7/KgI/587/9/b//fsmvT6lf33uNX+VAZaDy6xuI9GW/wonCgcKvT/n1GeVXt6ru+dd8fY4wjd/P+PNIHuFE4ddnjO/P2H+V+NB/vv6j/PqM/XniolX3Pp/vJ9lH+3zFjhhbfZLSo83PxzSUSiX+hed5luIo1UpcZH0epgRXfj/NtT7fHfH8fOpX+PXdhkz9KJHPz4dG5PHN/PPNF1V+P87+eZza6lpH4mrLf7+1JlNEQS4u+lmXqlT5/Szn+yw1ERqFubTxcY8mPrNCNzX9FSY6qzIfHs+nDK4sS1ORj24m7+N5mIjn54El4qrmn3/Q4srvx6nTP8w7Evp5tszmHRH9PNts82dxdCSkVm0+7NfmvVddsvls9vmMyOeHASL3Ze+3RkAa1OY9qi7b/F2YPdEZm82tx/MxE5+52TzgWSZAa7P5l8F+UVrjymRzQzy9bTZ/16Yhnx+qyeZhz9K0TpXfj9M/j9MMcqpJtfmXeT9CR6FebG5BlWVd2kBlrzZ/48cmCm2z+ZM/tlDolTkEkDeuLDZ3QWlsNn/WpmPo/6RftvkbQd65skSQJ0Kz2hwSyBOixW3uUX84STZ/FqaPqkPmED+OfH5iMqU5xI8jINFq8yd+olUds3kgnZ+QzDaHlRnphzLbbA4JFAjoJ/6KzZ8ICuPKFEGBeCQuNo/EZ1Sbw9KMQZUpgCIBmtXmb/5E4rOqzSF+RqPKYvOBhPKPuHldDuSjstn8yZ+BdHT7WRgCaBhXlgQayEc7t/lAPD/pl23+rs0xuLJE0EBCuv3QDgk0EJFuP7S/ATSRkA5q8ylVl2z+rsuZ+Gw/tEP8zBdQ/xMryeZP/EyrumzzN3+mo1JvNp+B0r7ZHJbmHCi1/Yf2J4Lm5MoUQXOh0CtziKDVUBkXmy+hyrQyl6KuEof8WYnPrDaH+FlGlSV+ViK0uM0X8in7r7QwF9Ipu68cQGtyZUmghXz2fdoTQdIQT9l9JZtLE67Ma1MaEto2apBA0hBR3oClAJKGhCSqzT/5I82r7mxzaYnP4HtzaQnQrDYfz6OcVZdt/uSPtERn26dBAIkgH20Xm4sgoLKrSmtTRLkSI0gE8ahuNn8iSAT55N1XTiARp0q0uQgC2rZpsDAF+eTtV44fkUmVOX5EkNC2UXvjRzTxGdTmoonO5HtzUeXKnECiic+2T3siSBTxlN1XiiBR58pic0VC20YNlyZ0CFY2YCmABDoE+xOAxwpOoEGwfaP2xo9Af2Bl91VsDv2B/cm+495coD6wwzbtzR+BAsEO+zQIIOlYkLa4VHACHYLVXVW2ObQIdtipvWuzJzyTV3DSE5/FKzjpiypTABkC2rZpYHNDPnn7VdalKVWW+DEktG3UIH4M+ZT9V8ofQzpl95VtbsGVZWka8tn3aW8EGeIpu68cQba4skSQJ0LjYnNPiCbdm4snQotVcOK96s4VnDj/BUOJH0dAKtTmHlVH9ubiSGffp2EAOfLRfqngxBGQGq/gJBpXJpsH4lHne3MJ5KPBKziJTpUpgCIBGrSCk0h85sXmEVRZ1mUkQotWcBLIpzdawQk0CF63dDmAoEHYlMXmUCH4n1A7780FKgT/E2qkghPoEDZliSAoEfxPrpEKTgb+kq45tzl0CF52dGlhQoPwqztXcAL9gZffvJX4GQnQZBWczFZ1zOYz0VmXvblM5CPtUsHJREAivIKTaVyZImhuv0NlNp/IRzrfm8scVJkCaCIgMVrByUQ+4ryCk9Wosth8ISEJujeXlfgMWsHJSnQmr+BkGVeWBFqJz+I2X4hH22VvvgZXlghaSEiFV3CyEFH+1VsKIG1IKO/o0ObapOrOe3NtyCf/5i3HjzYElHd0GD/arOpIBadpAqH86i3bXFviMy57c20J0OQVnLbJlRhB2hKexSs4FeTTG7e5ilAlrkwVBNSFVnAKBUKUijTHj0KBUJU5fhQKhCh7v2RzhQYhakWaFiY0CFG3dCmAFBqETZkTSKFCiFqRYgQpVAhRf/OWbK7QIWzKsjahRIhSkuYEUk2IJq3gVBOhxSo4Va86YnNFPtL43lwVAYmwCk51Vh2p4FSRzj5oBAGkHfnIrWnXjoDE+N5cu3IlRpB2xCPOKzjtyEeCV3DanSqTzXsCNOjeXHviM3kFp31SZY4f7YnQohWcGvJR3rSrIR0VvjdXU64sCWTIR5VWcGqIRzuv4NScK4vNDQmp8b25GiJSpxWcGhLSYBWc2qq6cwWnnvhcmnb1BGiyvbm6Vh2p4NQTnXWp4NSRT2+XCk6hQxh/sorZHFqETZnWJpQIo+79cgRBhzD+pBqp4BQqhKpMAQQFwig7v2xzKBDGn0gje3OFAqEqS/xAgTDK3i/HDzQI40+inSs4jUTn0rRrBFeWpRmJz6IVnAbikcYrOI3FlSWCBhKSS9OuAxGJ0r25DiQknVVwOnrVnSs4HchHjFdwOhCQOLX5iKoje3MdSEfiUsHpSHzGpYLTkQBNXsHpbFyZbD4TnsX35jqRjzZewensVJkCaCIg5VNwOpGPXqbgdAZVlnU5kZDyKTidyEf5FJxOpKOXKThdjSuLzRfyUT4FpyvhuUzB6epcWSJoJUKXKThdCRGfgtOFhDqdgtM1qu5cwelCPv0yBafQH8zDeMwnfjrUB/M0HvPYvEOBMO/jMR0qhHkaj3kTqEOHME/jMU8EdWgR5mk85hNBHUqEeRiPeW3eoUOY1/GYDhXCPIzHjOdxTtQNWsH1lvhMXsF1aVSZbd4lEeLjMV2Qz2E85pM/XZDOPh7zBlAX48qcQF2Qj/CmvQviuY3HdBlcmSOoCxLax2MCHiciOozHfAKoKxIS2rR3lao77827Jj6DV3BdE6DJKriuVnWkguua6Nya9q7I5zoe0xUBncZjPhHUdXIlRlBXxHMYj3kiqHfko5emvXehyrQyOwLax2Oe/Okd+ezjMW/89G5UmeOndySkvGnvPfHh4zG9JzqTV3C9T67MCdR74rNoBdcN8fRL095NuLKsTUNC+3gMJBB0COswHvMGEHQI6zAe8+QPNAhrH48Bm0N/sK7jMR36g3UYj3niB+qDdRqPefMHCoR1Go+BAIIKYZ3GY8Dm0CGs63hMhxZhncZjngjyhGfyCq574rN4BdfdqTLZ3BHQZTymO/LZx2MgfnxSZYkfR0KH8ZgnfgL5CG/aeyCd23hMD+XKkkCBfA7jMU8EBeI5jMe8ERTOlcXmkQhdxmN6JESTVnA9EqHFKrgeq+rOFVwfyEcvTXsfCIiPx/ShVUcquD6QzmE8BgJoIJ/DeAwk0EBAemna+wiuTGtzIJ7DeMwbQQP57OMxkEBjUWUKoJkA8aa9z8TnMh7Tp1JliZ+ZCC1awfWJfA7jMU/+vA2CtMN4DNj8bRB2ZVmab4XwLVVawfW3QvgWdl7B9bdD2JUlgt4S4Vt6adr72yF8K/l4TH87hG9hsAquvw3CR3eu4PrbH3wLB6/g+kqAaNPeV1Qd25uvRGddKri+kM9hPAYSaCGg03jMJ4KsNa5Em1tDPLfxGGvIZx+PeRPIWqdKDCBrCGgfj3nyxxrykUvTbi2oMq9La0joMB7ziR9ric+gFZy1RGfyCs6kcWW2uUniw8djTBDPYTzmiSCTzpU5gkyQ0D4e8yaQCSJS3rSbICE+HmMyqu5cwZkgn3085o0fEwS0j8d84se0VR2xuSnSuY7HmCY+41LBmSZAk1dwpsaVGEGmCc+laTdFPrfxGNNBlRhApghoH4958sfeAkHkMB7zxo+9BcKmLDZ/C4RvJR+PsbdB+BZ2WsHZ2yB8C41XcPY2CLsyJ5C9FYLIaTzmsflbIYhcx2Ps7RB2ZY4ge0sEkcN4TMDjTIgmreDMEqFFbW5Sdee9uRny2cdjIH4MAQk9iGpmVUcqODOkI7em3Qz5XMdjzBCQXA6imk2uTBFkiEcuB1HNkY9cmnZzocq0Mj0B4gdRzROfy0FUc6PKEj+eCPGm3Rz5XMZjzJGOXg6imk+uLAnkyEf5QVQLxKOXpt1CuLKszUBCejmIaoGIlB9EtUBCSg+iWnjVEZtH4nMZj7FIgOhBVItZdaSCs0h0bgdRbSCffmva7e0QRK/jMfa2CLsyRdBbIogexmMggt4OQXQfj8EEeiuETZls/hYIorfxGHsLBNHDeAzEz1sgbMoSP2+BIHoaj3ni520QRE/jMY/NZ6JzGY+xqVxZEmgmPvwgqk3EI5eDqDadK4vNJxK6jcfYRESH8ZgngCYS2sdjnvyZq+rOFZwt5LONx6DNFwLi4zG2tOpIBWcL6RzGYyCAVuIzLhWcrQRoXmy+givT2lwJz+IVnC3ks4/HQAKtRZUYQN4Q0D4e89jcG/K5jcd4U6rM8eMNCe3jMU/8eEM+h/GYT/54Qzr7eMxrc2/BlXlpekM+h/GY8TzMhGfwCs7b4socQS6J0OQ2d0mI+HiMCxLax2M++ePSq+5cwbkgn208BuLHP/2B/bzKkTbt/qkPXh3Zm/unQPijvB1E9U+F8Ed6O4jqnw7hj/RyENU/LcJJiTb3T4lgz7s7yd7cPx2C7e/uzAnknwrBjm/5fALIPwWCHV/y+eaPa+JzadpdgyrLutREiB9EdUU+wg+iuiIduRxE9d64sti8I5/LeIx3xCOXg6jeO1fmCPKOhORyENU7IhLetHtHQnw8xvuounMF5z3xuRxE9Z4A0YOobq3qmM0t0bmNx7ghH70dRHVDQHo5iOpmXJkiyBCPXpp2N+RzG49xG1SZAsgQkPKDqG7IRy8HUd0bVRabOxK6jMe4Jz78IKp7onM5iOpuXFkSyBMf3rS7I57beIz74MoSQY6E+uUgqvuLSE/jMU8ARUOhUpuHVN15b+6hKOy8gvPoqDRWwXlY1ZEKzsNR6TebR6D0Nh7jMVA6eAXnMbkyRVAkPJNXcD4Sn3Wx+RCqTCtzIKB9PObNn4F85HIQ1YdRZYmfgYSEN+0+kM9lPMYH0pHLQVQfkytLAg3kI/wgqk/EI5em3adwZVmbMxG6HET1mRDxg6g+EyF6ENWnVx2x+UQ+t/EYnwhI6UFUn7PqSAXnE+no7SCqL+Sjt6bdFwK6jcf4Uq5MEbQQj14OovpCPno5iOrLqTLZfCVAfDzGV+JzOYjqa1JliZ+VCPGDqNFePqf3fD42j0+DoM8mkezNoyl+Sb1UcNE6Sjut4KIZCo1XcNGcK7PNowVKL9cxRBuo5NcxRJsopNcxRFtVd67gQhKfy3UMIYJKeh1DiFYdqeBCkM71OoYQ5HO9jiEEAd2uYwgJrkxrUxDP7TqGEORzu44hZFElBlAoArpcxxCKfG7XMYQqVeb4CU2E+HUMoYkPv44hNNG5XMcQGlxZlqYin8t1DKGI53YdQ+jiyhxB0ZHQ7TqG6Ijoch1DdCTEr2OI3qvuXMFFRz636xiiIyB+HUP0qDqyN4+e6NyuY4ie+NyuY4ieAF2uYwhrXJlsbojndh1DGPK5XccQ1qkyBRAUCHa7jiGgQLDrdQwBBYJdr2MIKBDsdh1DQINgt+sYAhoEu17HENAg2P06hoAKwW7XMQRUCHa9jiGgQ7D7dQzhidDlIGp4QsSb9nAkxK9jCB9Vd67gwpHP7TqGcATEr2OIaFXHbB5I53odQwTyuV7HEIGAbtcxRBhXpggKxHO7jiEi8blcxxAxqDIFUCRA/DqGiMTnch1DjEaVxeYDCV2uY4iBfC7XMcRAOrfrGGIYV5YEGsjnch1DDMRzu44hxuDKEkEDCd2uY4iBiC7XMcREQvw6hphSdee9eczE53IdQ8wEaLEKLqZVHangYiKd3m42hwrh9JpPXJrQIZxe8wkRBC3CpkwRBCXC6TWfEEHQIRze8ok2hwqhKtPKhAKhvg005w8UCIe3fGL8QIFQlSV+oECoLwTNNl+Jz+R785XoLF7BxZpcWRJoIZ/9osQngkZDPPsphtfmowlX5rU5GhIS5RXcaIhoO8fwBtBoSGg7yPDkz2hedWebj4Z8tmMMsC5HQ0DbMYYnfkabVUcquNESnXGp4IYkPvNi8yEJ0OJ78yHKlRhBQxDPfo7hjaAhyGc7xgAJNMSpEm0+BAGp0r35EOSzHWOA+BkyqTLHzxAkpEYruKHIZz/I8Nh8KNLZzzHAylTlypxAQxOfQSu4oQnP5BXcUOfKYnNNhBbfmw9FRNs5hjeAhiKh7SDDkz9DV9WdK7gB/cHhLZ9oc+gPDm/5fNcl1AdRG9KUPwMKhO11oDmABlQIp9d8QgIN6BBOr/kEm0OLsCnT2oQS4fSazzeCBnQIh7d8QgINqBCqMgWQJUCT29wSn8X35sOUKkv8GBKSRiu4YchnP8jw5o8hnf0cA9jcgivL0jTkI51WcMMQz36KASLIFleWCHIkJKRp/7f/Bw==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Rows = Table.FromRows(Payload, {\"Transaction ID\", \"Sale Date\", \"Region\", \"Product ID\", \"Net Sales Cents\"}),",
+                "    Typed = Table.TransformColumnTypes(Rows, {{\"Transaction ID\", type text}, {\"Sale Date\", type date}, {\"Region\", type text}, {\"Product ID\", type text}, {\"Net Sales Cents\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Sales",
+            "expression": [
+              "DIVIDE(SUM('Sales'[Net Sales Cents]), 100)"
+            ],
+            "formatString": "$#,0.00",
+            "description": "Net sales after discount. The source stores money in cents.",
+            "lineageTag": "758bcf61-92f1-5153-b749-71383e3ffbcb"
+          },
+          {
+            "name": "Transaction Count",
+            "expression": [
+              "DISTINCTCOUNT('Sales'[Transaction ID])"
+            ],
+            "formatString": "#,0",
+            "description": "Counts distinct validated sales transactions.",
+            "lineageTag": "2fa97276-1a21-587b-b29e-6f306e78b8e0"
+          },
+          {
+            "name": "Average Sale per Transaction",
+            "expression": [
+              "DIVIDE([Total Sales], [Transaction Count])"
+            ],
+            "formatString": "$#,0.00",
+            "description": "Divides net sales by the distinct number of transactions in context.",
+            "lineageTag": "09639f91-9d56-596f-b0a0-f95711a4e3df"
+          },
+          {
+            "name": "High-Value Transactions",
+            "expression": [
+              "COALESCE(",
+              "    CALCULATE([Transaction Count], KEEPFILTERS('Sales'[Net Sales Cents] > 100000)),",
+              "    0",
+              ")"
+            ],
+            "formatString": "#,0",
+            "description": "Counts transactions whose post-discount value strictly exceeds USD 1,000.",
+            "lineageTag": "3bd7cadf-f368-5ee0-8aa4-c338121594dc"
+          },
+          {
+            "name": "Sales YTD",
+            "expression": [
+              "VAR LastSaleDate = MAX('Sales'[Sale Date])",
+              "RETURN",
+              "    IF(",
+              "        NOT ISBLANK(LastSaleDate),",
+              "        VAR YearStart = DATE(YEAR(LastSaleDate), 1, 1)",
+              "        RETURN",
+              "            CALCULATE(",
+              "                [Total Sales],",
+              "                FILTER(ALL('Calendar'), 'Calendar'[Date] >= YearStart && 'Calendar'[Date] <= LastSaleDate)",
+              "            )",
+              "    )"
+            ],
+            "formatString": "$#,0.00",
+            "description": "Calendar-year net sales through the latest sale date in the current context.",
+            "lineageTag": "ab179d7f-2c2f-52d0-8773-4d3748ed1af0"
+          },
+          {
+            "name": "Top 5 Product Revenue",
+            "expression": [
+              "VAR ProductId = SELECTEDVALUE('Products'[Product ID])",
+              "VAR Candidates = ADDCOLUMNS(ALLSELECTED('Products'), \"@Revenue\", [Total Sales])",
+              "VAR TopProducts =",
+              "    TOPN(5, FILTER(Candidates, NOT ISBLANK([@Revenue])),",
+              "        [@Revenue], DESC, 'Products'[Product ID], ASC)",
+              "RETURN",
+              "    IF(",
+              "        NOT ISINSCOPE('Products'[Product Name])",
+              "            || CONTAINS(TopProducts, 'Products'[Product ID], ProductId),",
+              "        SUMX(FILTER(TopProducts, ISBLANK(ProductId) || 'Products'[Product ID] = ProductId), [@Revenue])",
+              "    )"
+            ],
+            "formatString": "$#,0.00",
+            "description": "Returns revenue only for the five highest-revenue products. Product ID breaks ties.",
+            "lineageTag": "eec9b551-4e06-5cb4-8f55-41a38bff1e50"
+          }
+        ]
+      },
+      {
+        "name": "Products",
+        "lineageTag": "ab4f3f8e-be41-580d-80e9-e739332358af",
+        "columns": [
+          {
+            "name": "Product ID",
+            "dataType": "string",
+            "sourceColumn": "Product ID",
+            "summarizeBy": "none",
+            "lineageTag": "be87d9b6-d4de-53bb-921a-80143483b0a4",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true,
+            "isKey": true
+          },
+          {
+            "name": "Product Name",
+            "dataType": "string",
+            "sourceColumn": "Product Name",
+            "summarizeBy": "none",
+            "lineageTag": "f53e1181-cce7-58b5-b1c8-a4a06c9b07c1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none",
+            "lineageTag": "7bdf7eda-354d-5da6-960c-6c3237f4d721",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Products",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Json.Document(Binary.Decompress(Binary.FromText(\"i45WCjAwVNJR8kksKMkvADJcc1KTS4ry8zKTi5VidUDSRkBR3/zS4lQg7ZicnFpcnF+UmQqTNQGKeqdWJuUnFqVgVWAKFHVJLc4GUm6lRXmZJaVFqUqxsQA=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Rows = Table.FromRows(Payload, {\"Product ID\", \"Product Name\", \"Category\"}),",
+                "    Typed = Table.TransformColumnTypes(Rows, {{\"Product ID\", type text}, {\"Product Name\", type text}, {\"Category\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Customers",
+        "lineageTag": "9c389ecb-b88a-5423-8ec7-757690086b31",
+        "columns": [
+          {
+            "name": "Customer Key",
+            "dataType": "int64",
+            "sourceColumn": "Customer Key",
+            "summarizeBy": "none",
+            "lineageTag": "bfcc78d1-3bef-5f72-aee8-ca0abb20e1af",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true,
+            "isKey": true
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none",
+            "lineageTag": "8c89af1b-072a-5e7a-afa7-42aded668336",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true
+          },
+          {
+            "name": "Loyalty Points",
+            "dataType": "int64",
+            "sourceColumn": "Loyalty Points",
+            "summarizeBy": "none",
+            "lineageTag": "9871ce90-e9b6-5b9f-adfd-42ace2a20130",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Customers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Json.Document(Binary.Decompress(Binary.FromText(\"XVM7akQxDLzLq1+hv+0DpE0TQoplixSBQGAXkg25fiwt9pPXnQZ5NBqPTyfct9fL1+X6d9n2KnDeT5QQrznVWEk7JPv2cv29fW47S2Vj65imNmncEXsgKvv29vFz6yzWvK779nz9dhZEdaDlSUV8EkLGCMQxPC5aja6s2ZAcWmQTOT923U/voaBwMOlcpJS49agZS16Lo6eOPfRetyRHXQ5l0RVLa+EH4TQAmtdZdY1FiCdXPMUULFK91snAdyDrRbhPP3wWVtTiWM2jrKlJwIvjhE7JMGb2Vypg7hMnx0t17UxziN5beFqJUAKR0WIRGp7i3Qy2UQm4FM5GI3qiuA4lFHxZrDa3XmCqoOKGSY5zY1Q0ZxIaTAV8R+FxLy4dcUaS4NX1AR1anKZ4eSmDllUVIneSneYO9uNwO2ZYrKPTZ+Tm/igeLU2jJQeEIX7ZEmuI0Kgs6WclcIf1CLeYS9O8QiHfShfXW/wBzf8yPqouMQFzzJaPaT3Q538=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Rows = Table.FromRows(Payload, {\"Customer Key\", \"Region\", \"Loyalty Points\"}),",
+                "    Typed = Table.TransformColumnTypes(Rows, {{\"Customer Key\", Int64.Type}, {\"Region\", type text}, {\"Loyalty Points\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Customers",
+            "expression": [
+              "COALESCE(DISTINCTCOUNT('Customers'[Customer Key]), 0)"
+            ],
+            "formatString": "#,0",
+            "description": "Counts unique customers that passed the Task 3 validation rules.",
+            "lineageTag": "9404d89b-00aa-5ae8-bc59-9346cb7e1447"
+          },
+          {
+            "name": "Total Loyalty Points",
+            "expression": [
+              "SUM('Customers'[Loyalty Points])"
+            ],
+            "formatString": "#,0",
+            "description": "Adds loyalty point balances for the filtered customer records.",
+            "lineageTag": "72563900-3b84-5269-9202-464d7878cb05"
+          }
+        ]
+      },
+      {
+        "name": "Region",
+        "lineageTag": "4b11ce66-36d7-5184-a115-c3320fec68d4",
+        "columns": [
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region",
+            "summarizeBy": "none",
+            "lineageTag": "a92215d9-fc18-59fb-8863-91becc8a561c",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "isKey": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Region",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Json.Document(Binary.Decompress(Binary.FromText(\"i45Wck0sLlGK1YlW8ssvKskAs4LzS6Gs0LzsvPzyPDA7PBWkMBYA\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Rows = Table.FromRows(Payload, {\"Region\"}),",
+                "    Typed = Table.TransformColumnTypes(Rows, {{\"Region\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Calendar",
+        "lineageTag": "b5e44d4c-7035-558f-a6ce-4ca3f7a32301",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "lineageTag": "e6a9d99b-5e8c-5463-9a7e-9cf92407afd0",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "isKey": true,
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "Year Month",
+            "dataType": "string",
+            "sourceColumn": "Year Month",
+            "summarizeBy": "none",
+            "lineageTag": "36d25002-63ac-5070-b2a6-460d2ee38692",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "lineageTag": "c1b22230-6d55-59fd-95e5-0f77e2a0760a",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ]
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Calendar",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Days = List.Dates(#date(2022, 1, 1), 1096, #duration(1, 0, 0, 0)),",
+                "    DateTable = Table.FromColumns({Days}, {\"Date\"}),",
+                "    Typed = Table.TransformColumnTypes(DateTable, {{\"Date\", type date}}),",
+                "    WithMonth = Table.AddColumn(Typed, \"Year Month\", each Date.ToText([Date], \"yyyy-MM\", \"en-US\"), type text),",
+                "    WithYear = Table.AddColumn(WithMonth, \"Year\", each Date.Year([Date]), Int64.Type)",
+                "in",
+                "    WithYear"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "dataCategory": "Time"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "2175fc68-7c01-5961-a143-bbf9c40e1681",
+        "fromTable": "Sales",
+        "fromColumn": "Sale Date",
+        "fromCardinality": "many",
+        "toTable": "Calendar",
+        "toColumn": "Date",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "0d89e12d-d9f1-5198-9326-0bb6c6b04776",
+        "fromTable": "Sales",
+        "fromColumn": "Product ID",
+        "fromCardinality": "many",
+        "toTable": "Products",
+        "toColumn": "Product ID",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "324ae2cf-e016-511f-a0ef-c077b7a7ef34",
+        "fromTable": "Sales",
+        "fromColumn": "Region",
+        "fromCardinality": "many",
+        "toTable": "Region",
+        "toColumn": "Region",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "f840b477-0163-53ca-82f3-db148924f47b",
+        "fromTable": "Customers",
+        "fromColumn": "Region",
+        "fromCardinality": "many",
+        "toTable": "Region",
+        "toColumn": "Region",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Sales\",\"Products\",\"Customers\",\"Region\",\"Calendar\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ]
+  }
+}

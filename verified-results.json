@@ -1,0 +1,69 @@
+{
+  "sales_period": [
+    "2022-12-31",
+    "2024-06-15"
+  ],
+  "sales_transactions": 749,
+  "total_sales_cents": 111882090,
+  "average_sale_usd": "1493.75",
+  "total_customers": 60,
+  "total_loyalty_points": 51255488,
+  "high_value_transactions": 281,
+  "sales_ytd_cents": 35135395,
+  "sales_by_region_cents": {
+    "North": 36881105,
+    "West": 36287136,
+    "East": 30769225,
+    "South": 7944624
+  },
+  "monthly_sales_cents": {
+    "2022-12": 75600,
+    "2023-01": 5999384,
+    "2023-02": 5988191,
+    "2023-03": 6457797,
+    "2023-04": 6023128,
+    "2023-05": 6830448,
+    "2023-06": 6372871,
+    "2023-07": 6700592,
+    "2023-08": 6446339,
+    "2023-09": 5996831,
+    "2023-10": 6783640,
+    "2023-11": 6410311,
+    "2023-12": 6661563,
+    "2024-01": 6424379,
+    "2024-02": 5991989,
+    "2024-03": 6655375,
+    "2024-04": 6154202,
+    "2024-05": 6361936,
+    "2024-06": 3547514
+  },
+  "top_products": [
+    {
+      "id": "P01",
+      "product": "Laptop",
+      "revenue_cents": 87959102
+    },
+    {
+      "id": "P05",
+      "product": "Desk",
+      "revenue_cents": 19871460
+    },
+    {
+      "id": "P04",
+      "product": "Keyboard",
+      "revenue_cents": 2643240
+    },
+    {
+      "id": "P02",
+      "product": "Mouse",
+      "revenue_cents": 1408288
+    }
+  ],
+  "loyalty_by_region": {
+    "Unknown": 35848165,
+    "East": 10466385,
+    "South": 3490764,
+    "West": 1442705,
+    "North": 7469
+  }
+}
