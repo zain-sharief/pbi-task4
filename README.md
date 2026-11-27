@@ -47,4 +47,4 @@ The expressions are built into the semantic model and listed in [measures.dax](m
 | Total Customers | Count distinct anonymous customer keys in the current region selection. |
 | Top 5 Product Revenue | Rank products by net sales, using product ID to break ties. Suppress products outside the top five. |
 
-To reproduce the all-regions totals, clear the Region slicer and compare the cards and charts to [verified-results.json](verified-results.json). The overview values above should match.
+
